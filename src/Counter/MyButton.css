@@ -1,0 +1,18 @@
+.my-btn{
+    background-color: rgb(150, 150, 149);
+    color: black;
+    margin-left: 380px;
+    margin-top: 50px;
+}
+.my-btn2{
+    background-color: rgb(150, 150, 149);
+    color: black;
+    margin-left: 30px;  
+}
+p{
+    text-align: center;
+}
+input{
+    background-color: white;
+    color:black;
+}
